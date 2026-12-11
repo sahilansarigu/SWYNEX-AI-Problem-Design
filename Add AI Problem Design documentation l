@@ -1,0 +1,66 @@
+
+SMS Spam Classification Using Machine Learning
+
+1. Problem Statement
+
+The objective of this project is to develop an AI-based system that classifies SMS messages into two categories: Spam and Not Spam (Ham).
+
+2. Target Users
+
+- Smartphone users
+- Students
+- General mobile users
+- People receiving unwanted messages
+
+3. Data Source
+
+The project will use the SMS Spam Collection Dataset from the UCI Machine Learning Repository.
+
+Dataset: https://archive.ics.uci.edu/dataset/228/sms+spam+collection
+
+4. Proposed AI Approach
+
+This project will use supervised machine learning classification.
+
+Steps:
+
+1. Collect the SMS dataset.
+2. Clean and preprocess text messages.
+3. Convert text into numerical features using TF-IDF.
+4. Train a Naive Bayes classification model.
+5. Predict whether a message is Spam or Not Spam.
+
+5. Constraints
+
+- Limited dataset size.
+- New spam patterns may affect predictions.
+- Language differences may reduce accuracy.
+- Personal messages must be protected.
+
+6. Evaluation Approach
+
+The model will be evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+
+7. Success Criteria
+
+The target is to achieve at least 90% accuracy on a separate test dataset, with good precision and recall.
+
+8. Expected Outcome
+
+The system will identify unwanted SMS messages and classify them as Spam or Not Spam.
+
+9. Conclusion
+
+This project demonstrates how Artificial Intelligence and Machine Learning can solve a real-world problem using text classification.
+
+---
+
+Internship: SWYNEX Technologies
+
+Task: Task 1 – AI Problem Design
